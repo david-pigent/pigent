@@ -1,6 +1,6 @@
 # Pigent
 
-在你自己电脑上运行的私人 AI 助手，模型任你选择。[官网](https://pigent.xyz) · [X](https://x.com/pigentink_) · [English](README.md)
+在你自己电脑上运行的私人 AI 助手，模型任你选择。[English](README.md)
 
 它读取你选定的一个文件夹并据此回答，经你同意后保存文件，记住你允许的内容，检查诈骗消息，还能帮你练习和执行加密货币交易。无需账号，没有跟踪。
 

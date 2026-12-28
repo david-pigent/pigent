@@ -2,13 +2,13 @@
 
 A private AI agent that runs on your own computer. Bring any model you like.
 
-It reads the files in one folder you choose, answers from them, writes files after you say yes, remembers what you allow, and checks messages for scams. There is no account and no tracking. [Website](https://pigent.xyz) · [X](https://x.com/pigentink_) · [中文](README.zh.md)
+It reads the files in one folder you choose, answers from them, writes files after you say yes, remembers what you allow, and checks messages for scams. There is no account and no tracking. [中文](README.zh.md)
 
 ![The Pigent dashboard, shown with sample data](docs/dashboard.webp)
 
 ## The story
 
-In the Prose Edda, two brothers forge a golden boar from a pigskin. Its bristles light up the darkest night. The pig in our logo is named after it: **Gullin**. Pig plus agent makes **Pigent**. A private agent used to work for people who could afford secrecy. Gullin has one client, and that is you.
+In the Prose Edda, two brothers forge a golden boar from a pigskin. Its bristles light up the darkest night. Our pig, **Gullin**, is named after it. Pig plus agent makes **Pigent**. A private agent used to work for people who could afford secrecy. Gullin has one client, and that is you.
 
 ## Start
 
