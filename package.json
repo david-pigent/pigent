@@ -1,0 +1,11 @@
+{
+  "name": "pigent",
+  "version": "0.1.0",
+  "description": "A private AI agent that runs on your own computer. Bring any model.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "pigent": "start.mjs" },
+  "engines": { "node": ">=22" },
+  "files": ["start.mjs", "src", "public", "examples"],
+  "scripts": { "start": "node start.mjs", "test": "node --test tests/agent.test.mjs tests/trade.test.mjs tests/work.test.mjs tests/make.test.mjs" }
+}
