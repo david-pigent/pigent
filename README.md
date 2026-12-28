@@ -2,7 +2,7 @@
 
 A private AI agent that runs on your own computer. Bring any model you like.
 
-It reads the files in one folder you choose, answers from them, writes files after you say yes, remembers what you allow, and checks messages for scams. There is no account and no tracking. [Website](https://pigent.xyz) · [中文](README.zh.md)
+It reads the files in one folder you choose, answers from them, writes files after you say yes, remembers what you allow, and checks messages for scams. There is no account and no tracking. [Website](https://pigent.xyz) · [X](https://x.com/pigentink_) · [中文](README.zh.md)
 
 ## The story
 
