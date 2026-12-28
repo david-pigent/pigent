@@ -11,7 +11,7 @@ import { homeDir } from '../src/store.mjs';
 import { ownMethod } from '../src/tools.mjs';
 import { docxText, pptxText, readText, writeText, xlsxText } from '../src/files.mjs';
 
-const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'wa-make-')); after(() => fs.rmSync(tmp, { recursive: true, force: true }));
+const tmp = fs.realpathSync.native(fs.mkdtempSync(path.join(os.tmpdir(), 'wa-make-'))); after(() => fs.rmSync(tmp, { recursive: true, force: true }));
 let r = 7; const rnd = () => (r = r * 16807 % 2147483647) / 2147483647; let p = 100;
 const C = Array.from({ length: 900 }, (_, i) => { const o = p; p *= 1 + (rnd() - .49) * .05; return { t: i * 864e5, o, h: Math.max(o, p) * 1.01, l: Math.min(o, p) * .99, c: p, v: 1 + rnd() }; });
 const say = (s, c = C) => openScript(s).run(c).signals;

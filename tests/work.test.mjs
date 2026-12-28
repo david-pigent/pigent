@@ -9,7 +9,7 @@ import { Store } from '../src/store.mjs';
 import { Agent } from '../src/agent.mjs';
 import { Work, away, dueAt, slot } from '../src/work.mjs';
 
-const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'wa-work-')); let fake, store, work, script = [], seen = [];
+const tmp = fs.realpathSync.native(fs.mkdtempSync(path.join(os.tmpdir(), 'wa-work-'))); let fake, store, work, script = [], seen = [];
 const call = (name, args) => ({ message: { role: 'assistant', content: '', tool_calls: [{ function: { name, arguments: args } }] }, done: true }), say = content => ({ message: { role: 'assistant', content }, done: true });
 before(async () => {
   fake = http.createServer(async (req, res) => { let b = ''; for await (const c of req) b += c; if (req.url === '/api/show') return res.end('{"capabilities":["tools"]}'); seen.push(JSON.parse(b)); res.end(JSON.stringify(script.shift() ?? say('done')) + '\n'); }); await new Promise(r => fake.listen(0, '127.0.0.1', r));

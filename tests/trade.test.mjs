@@ -13,7 +13,7 @@ import { createServer } from '../src/server.mjs';
 import { wantsMemory, wantsOrder } from '../src/agent.mjs';
 import { terms } from '../src/files.mjs';
 
-const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'wa-trade-')), KEY = 'K'.repeat(20), SECRET = 'S'.repeat(20), DAY = 86_400_000;
+const tmp = fs.realpathSync.native(fs.mkdtempSync(path.join(os.tmpdir(), 'wa-trade-'))), KEY = 'K'.repeat(20), SECRET = 'S'.repeat(20), DAY = 86_400_000;
 let ex, hosts, price = 100, orders = [], how = 'ok', may, bars = null, app, base, n = 0;
 const listen = s => new Promise(r => s.listen(0, '127.0.0.1', () => r(s.address().port)));
 const flat = (count, v = 100) => Array.from({ length: count }, () => v), today = () => Math.floor(Date.now() / DAY) * DAY;
